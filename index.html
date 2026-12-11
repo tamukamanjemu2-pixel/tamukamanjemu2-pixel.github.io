@@ -3,31 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f3">
-  <meta name="description" content="Tamuka Manjemu — Software Engineer building reliable distributed systems, low-latency services, and machine learning infrastructure.">
-  <meta property="og:title" content="Tamuka Manjemu — Software Engineer">
-  <meta property="og:description" content="Backend systems. Performance engineering. Applied ML.">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Tamuka Manjemu is a research engineer working on language-model post-training, verifiable reasoning, evaluation, and efficient ML systems. Research interests, paper-to-code implementations, projects and experience.">
+  <meta property="og:title" content="Tamuka Manjemu — Research Engineer">
+  <meta property="og:description" content="Research at the intersection of post-training, evaluation, and efficient machine learning systems.">
   <meta property="og:type" content="website">
-  <title>Tamuka Manjemu — Software Engineer</title>
+  <meta property="og:url" content="https://tamukamanjemu2-pixel.github.io/">
+  <meta name="color-scheme" content="light">
+  <title>Tamuka Manjemu — Research Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="top-rule" aria-hidden="true"></div>
+
   <header class="site-header sticky-top">
-    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
-      <div class="container-xl">
-        <a class="navbar-brand" href="#top" aria-label="Tamuka Manjemu home"><span class="brand-mark">tm<span class="brand-dot">.</span></span><span class="brand-label">Tamuka Manjemu</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="navLinks">
-          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
-            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#work">Experience</a></li>
-            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-            <li class="nav-item"><a class="nav-link" href="#stack">Expertise</a></li>
+    <nav class="navbar navbar-expand-lg navbar-light" aria-label="Main navigation">
+      <div class="container-xxl px-4 px-lg-5">
+        <a class="navbar-brand brand" href="#top" aria-label="Tamuka Manjemu — top of page">
+          <span class="brand-monogram">TM<span class="brand-fullstop">.</span></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-name">Tamuka Manjemu <small>Research Engineer</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-lg-center gap-lg-4">
+            <li class="nav-item"><a class="nav-link" href="#interests">Research interests</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Selected work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#papers">Reproductions</a></li>
+            <li class="nav-item"><a class="nav-link" href="#background">Background</a></li>
             <li class="nav-item"><a class="nav-link nav-contact" href="mailto:tamuka.manjemu2@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></li>
           </ul>
         </div>
@@ -36,73 +44,247 @@
   </header>
 
   <main id="main">
-    <section id="top" class="hero section-pad">
-      <div class="container-xl">
-        <div class="row align-items-end gy-5">
-          <div class="col-lg-9">
-            <p class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE ENGINEER <span class="eyebrow-divider">/</span> CHAPEL HILL, NC</p>
-            <h1>Building software<br>that <em>holds up.</em></h1>
-            <p class="hero-lead">I'm Tamuka, a software engineer focused on backend and distributed systems, performance engineering, and production-grade AI infrastructure.</p>
-            <div class="d-flex flex-wrap gap-3 hero-actions">
-              <a class="btn btn-ink" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-              <a class="btn btn-outline-ink" href="mailto:tamuka.manjemu2@gmail.com">Let's connect <span aria-hidden="true">↗</span></a>
+    <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="hero-topline d-flex flex-wrap justify-content-between gap-2">
+          <span class="micro">RESEARCH PORTFOLIO / 2026</span>
+          <span class="micro hero-location"><span class="signal-dot" aria-hidden="true"></span> Chapel Hill, North Carolina · PhD &amp; research engineering</span>
+        </div>
+        <div class="row g-5 align-items-end hero-content">
+          <div class="col-lg-8">
+            <p class="pretitle">Hi, I'm Tamuka. I build and investigate learning systems.</p>
+            <h1 id="hero-title">The science of <em>learning.</em><br>The systems <em>behind it.</em></h1>
+            <p class="hero-lede">My work sits where <strong>language-model post-training</strong>, <strong>verifiable evaluation</strong>, and <strong>high-performance computing</strong> meet. I translate research ideas into testable implementations—then measure what actually changes.</p>
+            <div class="hero-actions d-flex flex-wrap align-items-center gap-3">
+              <a class="primary-link" href="#work">Explore selected research <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="mailto:tamuka.manjemu2@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-          <div class="col-lg-3 hero-aside">
-            <p class="aside-top">THE SHORT VERSION</p>
-            <p class="aside-text">I like hard engineering problems: shaving milliseconds, making systems reliable, and turning research into something useful.</p>
-            <div class="social-row"><a href="https://github.com/tamukamanjemu2-pixel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/tamuka-m" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+          <div class="col-lg-4">
+            <aside class="hero-sidebar" aria-labelledby="right-now-heading">
+              <div class="aside-kicker" id="right-now-heading">ON MY RESEARCH DESK <span aria-hidden="true">↘</span></div>
+              <div class="sidebar-entry"><span>01</span><p>Reward design &amp; preference optimization</p></div>
+              <div class="sidebar-entry"><span>02</span><p>Deterministic rollout verification</p></div>
+              <div class="sidebar-entry"><span>03</span><p>Kernel-level efficiency &amp; distributed training</p></div>
+              <p class="sidebar-footnote">Interested in PhD research and research engineering collaborations.</p>
+            </aside>
           </div>
         </div>
-        <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="hero-arrow" aria-hidden="true">↓</span><span>01 — 05</span></div>
-      </div>
-    </section>
-
-    <section id="about" class="about-section section-pad">
-      <div class="container-xl">
-        <div class="row gy-4">
-          <div class="col-lg-3"><p class="section-index">01 / ABOUT</p></div>
-          <div class="col-lg-8 offset-lg-1">
-            <h2 class="section-heading">Practical engineering.<br><span class="muted-heading">Measured impact.</span></h2>
-            <p class="large-copy">Over the past five years, I've worked across high-volume financial infrastructure, latency-sensitive media services, and LLM-powered operational workflows. My approach is straightforward: understand the constraints, build with care, and measure what matters.</p>
-            <div class="stats-grid">
-              <div><strong>40M<span>+</span></strong><span>Monthly payment transactions supported</span></div>
-              <div><strong>62<span>%</span></strong><span>Reduction in p99 media-feed latency</span></div>
-              <div><strong>64<span>×</span></strong><span>Rollout verifier throughput speedup</span></div>
-            </div>
-          </div>
+        <div class="hero-bottom d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <div class="research-keywords"><span>POST-TRAINING</span><i aria-hidden="true">/</i><span>EVALUATION</span><i aria-hidden="true">/</i><span>ML SYSTEMS</span></div>
+          <a href="#statement" class="scroll-cue">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
 
-    <section id="work" class="section-pad work-section">
-      <div class="container-xl">
-        <div class="row gy-4 section-head-row"><div class="col-lg-3"><p class="section-index">02 / EXPERIENCE</p></div><div class="col-lg-9"><h2 class="section-heading">Where I've <em>built.</em></h2><p class="section-subtitle">Selected professional experience, from financial systems to applied AI.</p></div></div>
-        <div class="experience-list">
-          <article class="experience-item row gx-lg-5 gy-3"><div class="col-lg-3"><p class="role-date">JUL 2026 — DEC 2026</p><span class="job-type">Contract</span></div><div class="col-lg-9"><div class="role-top"><h3>Trusted Hands Care</h3><span>Software Engineer</span></div><p>Designed Python/FastAPI and LangGraph services for intake and care-log automation, with deterministic validation and human review. Reduced administrative work by 55% and LLM API spending by 42% through model routing and telemetry. Deployed containerized services on AWS EKS.</p><div class="tag-list"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Redis</span><span>AWS EKS</span></div></div></article>
-          <article class="experience-item row gx-lg-5 gy-3"><div class="col-lg-3"><p class="role-date">MAR 2025 — JUL 2026</p><span class="job-type">Contract</span></div><div class="col-lg-9"><div class="role-top"><h3>Swizil</h3><span>Software Engineer</span></div><p>Profiled and optimized concurrent C++ and Go microservices, cutting p99 media-feed latency by 62%. Delivered a C++/React Native on-device processing pipeline at 45 ms local latency, and streamlined container deployments from three hours to 18 minutes.</p><div class="tag-list"><span>C++</span><span>Go</span><span>React Native</span><span>Docker</span><span>Kubernetes</span></div></div></article>
-          <article class="experience-item row gx-lg-5 gy-3"><div class="col-lg-3"><p class="role-date">JAN 2021 — DEC 2024</p><span class="job-type">Full-time / Part-time</span></div><div class="col-lg-9"><div class="role-top"><h3>ZB Financial Holdings</h3><span>Software Engineer</span></div><p>Built event-driven Spring Boot and Kafka payment infrastructure supporting 40M+ monthly transactions. Shortened reconciliation from six hours to 11 minutes and reduced payment incident tickets by 73% with distributed idempotency controls. Mentored four engineering interns.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Distributed Systems</span></div></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section-pad project-section">
-      <div class="container-xl">
-        <div class="row gy-4 section-head-row"><div class="col-lg-3"><p class="section-index">03 / SELECTED PROJECTS</p></div><div class="col-lg-9"><h2 class="section-heading">Curiosity, <em>compiled.</em></h2><p class="section-subtitle">Independent research engineering and hands-on performance work.</p></div></div>
+    <section class="statement-section section-shell" id="statement" aria-labelledby="statement-title">
+      <div class="container-xxl px-4 px-lg-5">
         <div class="row g-4">
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-card-head"><span>01 / POST-TRAINING SYSTEMS</span><span class="project-symbol" aria-hidden="true">↗</span></div><div class="project-visual visual-one" aria-hidden="true"><div class="visual-grid"></div><div class="visual-metric"><span>ROLLOUT VERIFICATION</span><strong>64×</strong><small>throughput improvement</small></div><span class="visual-label">C++20 / JAX / XLA</span></div><div class="project-body"><h3>axon-rl</h3><p>A pure-JAX GRPO/DPO post-training engine, paired with a multithreaded C++20 rollout verifier and zero-copy nanobind integration. Includes a custom XLA FFI primitive with gradient checks.</p><div class="project-footer"><div class="tag-list"><span>C++20</span><span>JAX</span><span>nanobind</span><span>Optax</span></div><a class="project-link" href="https://github.com/tamukamanjemu2-pixel/axon-rl" target="_blank" rel="noopener noreferrer" aria-label="View axon-rl on GitHub">View repository ↗</a></div></div></article></div>
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-card-head"><span>02 / GPU & DISTRIBUTED TRAINING</span><span class="project-symbol" aria-hidden="true">↗</span></div><div class="project-visual visual-two" aria-hidden="true"><div class="visual-grid"></div><div class="visual-metric"><span>ATTENTION THROUGHPUT</span><strong>2.4×</strong><small>vs. eager PyTorch</small></div><span class="visual-label">PYTORCH / TRITON / FSDP2</span></div><div class="project-body"><h3>torch-nano-frontier</h3><p>Distributed mixed-precision fine-tuning and reinforcement learning experiments, with custom Triton attention and fused normalization kernels. Focused on throughput, activation memory, and numerical correctness.</p><div class="project-footer"><div class="tag-list"><span>PyTorch</span><span>Triton</span><span>FSDP2</span><span>DAPO</span></div><a class="project-link" href="https://github.com/tamukamanjemu2-pixel/torch-nano-frontier" target="_blank" rel="noopener noreferrer" aria-label="View torch-nano-frontier on GitHub">View repository ↗</a></div></div></article></div>
+          <div class="col-lg-3"><div class="section-label"><span>01</span><span>RESEARCH STATEMENT</span></div></div>
+          <div class="col-lg-9">
+            <h2 id="statement-title" class="statement-title">I am interested in a fundamental question: <em>how do we make learning systems more capable without losing the ability to understand, verify, and afford them?</em></h2>
+            <div class="row g-4 statement-copy">
+              <div class="col-md-6"><p>My research engineering work explores the full path from an objective written on paper to a system that can run it: preference losses, group-relative policy optimization, sampling, reward verification, and numerical kernels.</p></div>
+              <div class="col-md-6"><p>I approach these problems with an experimental mindset: implement the simplest correct baseline, inspect failure modes, profile bottlenecks, and document the hardware and assumptions behind the results.</p></div>
+            </div>
+            <div class="statement-signature"><span class="small-rule"></span><span>TAMUKA MANJEMU · M.S. COMPUTER SCIENCE</span></div>
+          </div>
         </div>
-        <p class="project-note">Project figures are taken from local experiments described in my resume; hardware and benchmark configurations are documented in the underlying project materials where available.</p>
       </div>
     </section>
 
-    <section id="stack" class="section-pad stack-section"><div class="container-xl"><div class="row gy-4"><div class="col-lg-3"><p class="section-index">04 / EXPERTISE</p></div><div class="col-lg-9"><h2 class="section-heading">The tools <em>behind the work.</em></h2><div class="skill-rows"><div class="skill-row"><h3>Languages</h3><p>Python · C++20 · Go · Java · SQL · Bash</p></div><div class="skill-row"><h3>Backend & systems</h3><p>Distributed systems · Kafka · Spring Boot · FastAPI · PostgreSQL · Redis · REST APIs</p></div><div class="skill-row"><h3>Infrastructure</h3><p>Kubernetes · Docker · AWS EKS · CI/CD · Linux / Unix</p></div><div class="skill-row"><h3>Machine learning</h3><p>JAX · PyTorch · Triton · FSDP2 · GRPO / DPO / DAPO · LangGraph</p></div></div><div class="education"><p class="section-index">EDUCATION</p><div><h3>M.S. Computer Science</h3><span>Quinnipiac University · 2026</span></div><div><h3>B.Com. Information Systems</h3><span>Midlands State University · 2022</span></div></div></div></div></div></section>
+    <section class="interests-section section-shell" id="interests" aria-labelledby="interests-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="section-heading d-flex flex-wrap align-items-end justify-content-between gap-3">
+          <div><div class="section-label"><span>02</span><span>RESEARCH AGENDA</span></div><h2 id="interests-title">Research <em>interests</em></h2></div>
+          <p class="section-deck">Three connected directions that inform my projects and doctoral research interests.</p>
+        </div>
+        <div class="interest-list">
+          <article class="interest-item row g-3">
+            <div class="col-md-2"><span class="interest-index">R / 01</span></div>
+            <div class="col-md-4"><h3>Post-training &amp;<br>alignment algorithms</h3></div>
+            <div class="col-md-6"><p>Understanding how reward signals, preference data, sampling strategies, and regularization shape model behavior. I study and implement GRPO, DPO, and related policy optimization methods.</p><div class="tagline">LLM RL · Preference learning · Optimization objectives</div></div>
+          </article>
+          <article class="interest-item row g-3">
+            <div class="col-md-2"><span class="interest-index">R / 02</span></div>
+            <div class="col-md-4"><h3>Reliable evaluation &amp;<br>verifiable reasoning</h3></div>
+            <div class="col-md-6"><p>Building deterministic verifiers and carefully scoped evaluations to distinguish genuine improvement from reward artifacts, faulty parsing, or misleading aggregate metrics.</p><div class="tagline">RLVR · Correctness · Ablations · Benchmark design</div></div>
+          </article>
+          <article class="interest-item row g-3">
+            <div class="col-md-2"><span class="interest-index">R / 03</span></div>
+            <div class="col-md-4"><h3>Efficient training &amp;<br>inference systems</h3></div>
+            <div class="col-md-6"><p>Making research workloads practical through C++ acceleration, XLA custom calls, GPU kernels, memory-aware execution, and distributed training. I care about latency, throughput, and reproducibility together.</p><div class="tagline">JAX/XLA · C++20 · CUDA/Triton · FSDP2</div></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <section id="contact" class="contact-section section-pad"><div class="container-xl"><p class="section-index">05 / WHAT'S NEXT</p><h2>Let's build something<br><em>worth building.</em></h2><div class="contact-bottom"><p>Interested in backend systems, performance engineering, or AI infrastructure? I'd love to hear from you.</p><a href="mailto:tamuka.manjemu2@gmail.com" class="contact-email">Say hello <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="work-section section-shell" id="work" aria-labelledby="work-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="section-heading d-flex flex-wrap align-items-end justify-content-between gap-3">
+          <div><div class="section-label"><span>03</span><span>SELECTED WORK</span></div><h2 id="work-title">Research <em>engineering</em></h2></div>
+          <p class="section-deck">Code, tests, and concrete implementation decisions—not just a list of frameworks.</p>
+        </div>
+        <article class="featured-work" aria-labelledby="axon-title">
+          <div class="row gy-4">
+            <div class="col-lg-4 featured-meta">
+              <div class="feature-number">01 <span>/ FEATURED REPOSITORY</span></div>
+              <p class="work-kind">PAPER-INFORMED IMPLEMENTATION<br>OPEN SOURCE · 2026</p>
+              <div class="work-stats">
+                <div><strong>64.45<span>×</span></strong><small>C++ verifier vs. Python baseline</small></div>
+                <div><strong>5.05<span>M</span></strong><small>Sequences / second at batch 4096</small></div>
+              </div>
+              <p class="footnote">Repository-reported local benchmark on Apple M4, 8 threads. Baseline and methodology linked in code.</p>
+            </div>
+            <div class="col-lg-8">
+              <h3 id="axon-title">axon-rl <span class="project-kicker">/ 01</span></h3>
+              <p class="featured-subtitle">Rebuilding the post-training loop, <em>from loss function to rollout verifier.</em></p>
+              <p class="work-intro">A pure-JAX GRPO/DPO research engine with a C++20 verification path, zero-copy nanobind buffers, and custom XLA FFI kernels. The project focuses on making post-training experiments both understandable and performant.</p>
+              <div class="work-diagram" role="img" aria-label="Implementation pipeline: JAX policy and objective, rollout generation, C++20 deterministic verification, analysis and metrics">
+                <div class="diagram-title">IMPLEMENTATION PATH <span>FIG. 01</span></div>
+                <div class="diagram-track">
+                  <div class="diagram-node"><b>01</b><span>JAX policy<br>&amp; objectives</span></div>
+                  <span class="diagram-arrow" aria-hidden="true">→</span>
+                  <div class="diagram-node"><b>02</b><span>KV-cached<br>rollouts</span></div>
+                  <span class="diagram-arrow" aria-hidden="true">→</span>
+                  <div class="diagram-node accent-node"><b>03</b><span>C++20<br>verifier</span></div>
+                  <span class="diagram-arrow" aria-hidden="true">→</span>
+                  <div class="diagram-node"><b>04</b><span>Ablations<br>&amp; telemetry</span></div>
+                </div>
+                <div class="diagram-caption">REPRODUCIBLE PIPELINE / JAX · C++20 · nanobind · XLA FFI</div>
+              </div>
+              <div class="contribution-grid row g-3">
+                <div class="col-md-6"><h4>Optimization objectives</h4><p>Implemented DPO and group-relative policy optimization with Optax, plus static-shape generation using a KV cache.</p></div>
+                <div class="col-md-6"><h4>Verification &amp; systems</h4><p>Built a multithreaded arithmetic/format verifier and a zero-copy sequence packer across Python/C++ boundaries.</p></div>
+                <div class="col-md-6"><h4>Numerical correctness</h4><p>Used custom VJP and finite-difference checks for fused masked reverse-KL forward/backward operations.</p></div>
+                <div class="col-md-6"><h4>Experimental measurement</h4><p>Documented verifier throughput across batch sizes and GRPO/DPO ablation traces under a defined setup.</p></div>
+              </div>
+              <div class="work-links d-flex flex-wrap gap-4">
+                <a href="https://github.com/tamukamanjemu2-pixel/axon-rl" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/tamukamanjemu2-pixel/axon-rl/blob/main/benchmarks/bench_verifier.py" target="_blank" rel="noopener noreferrer">See benchmark code <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <div class="row g-4 secondary-work">
+          <div class="col-lg-6">
+            <article class="small-work">
+              <div class="small-work-top"><span>02 / SYSTEMS RESEARCH</span><span>ONGOING</span></div>
+              <h3>Forge<span class="muted-portion"> / GPU inference runtime</span></h3>
+              <p>A C++20/CUDA runtime built from the ground up: tensor metadata, memory ownership, kernel implementations, explicit streams, a computation graph, and a single-stream execution scheduler.</p>
+              <p class="small-work-detail"><strong>Measurement discipline:</strong> NVIDIA T4 baseline kernels documented separately from future optimization claims; several GPU validation milestones remain open.</p>
+              <div class="mini-keywords">C++20 · CUDA · GPU memory · Operator correctness</div>
+              <a href="https://github.com/tamukamanjemu2-pixel/forge" target="_blank" rel="noopener noreferrer">Code &amp; engineering notes <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="small-work">
+              <div class="small-work-top"><span>03 / REPRODUCTION TRACK</span><span>EXPERIMENTAL</span></div>
+              <h3>torch-nano-frontier<span class="muted-portion"> / training &amp; kernels</span></h3>
+              <p>A distributed-training and GPU-kernel exploration informed by FSDP2 supervised fine-tuning, DAPO-style RL, and Triton fused operators for normalization and attention.</p>
+              <p class="small-work-detail"><strong>Scope:</strong> Mixed-precision training, kernel fusion, analytical backward passes, and memory/performance comparisons. Public implementation and complete benchmark configurations are not yet linked.</p>
+              <div class="mini-keywords">PyTorch · FSDP2 · DAPO · Triton</div>
+              <a href="https://arxiv.org/abs/2503.14476" target="_blank" rel="noopener noreferrer">DAPO reference paper <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="papers-section section-shell" id="papers" aria-labelledby="papers-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="section-heading d-flex flex-wrap align-items-end justify-content-between gap-3">
+          <div><div class="section-label"><span>04</span><span>REPRODUCTIONS &amp; READING</span></div><h2 id="papers-title">From <em>papers</em> to code</h2></div>
+          <p class="section-deck">Original research papers that inform my implementations and current experiments.</p>
+        </div>
+        <p class="paper-disclaimer">These are <strong>papers by other researchers</strong> whose methods I study or implement—not publications I claim to have authored. Implementation coverage is stated separately for each.</p>
+        <div class="paper-list">
+          <article class="paper-row">
+            <div class="paper-marker">P / 01<span>2023</span></div>
+            <div class="paper-main"><div class="paper-category">PREFERENCE OPTIMIZATION · IMPLEMENTED IN AXON-RL</div><h3>Direct Preference Optimization: Your Language Model is Secretly a Reward Model</h3><p>Rebuilt the paired-preference training objective in pure JAX/Optax, with a separate reference policy and tracked preference diagnostics.</p></div>
+            <div class="paper-action"><a href="https://arxiv.org/abs/2305.18290" target="_blank" rel="noopener noreferrer" aria-label="Read Direct Preference Optimization paper">Paper ↗</a><a href="https://github.com/tamukamanjemu2-pixel/axon-rl" target="_blank" rel="noopener noreferrer" aria-label="View DPO implementation">Code ↗</a></div>
+          </article>
+          <article class="paper-row">
+            <div class="paper-marker">P / 02<span>2024</span></div>
+            <div class="paper-main"><div class="paper-category">GROUP-RELATIVE POLICY OPTIMIZATION · IMPLEMENTED IN AXON-RL</div><h3>DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models</h3><p>Implemented GRPO-style group-relative advantages, sampled rollouts, deterministic arithmetic rewards, and clipped optimization for a scoped reproduction.</p></div>
+            <div class="paper-action"><a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener noreferrer" aria-label="Read DeepSeekMath paper">Paper ↗</a><a href="https://github.com/tamukamanjemu2-pixel/axon-rl" target="_blank" rel="noopener noreferrer" aria-label="View GRPO implementation">Code ↗</a></div>
+          </article>
+          <article class="paper-row">
+            <div class="paper-marker">P / 03<span>2025</span></div>
+            <div class="paper-main"><div class="paper-category">SCALED REINFORCEMENT LEARNING · EXPERIMENTAL REPRODUCTION</div><h3>DAPO: An Open-Source LLM Reinforcement Learning System at Scale</h3><p>A reference for my distributed RL training experiments. I am interested in how sampling and policy-update choices affect efficiency and measurable reasoning performance.</p></div>
+            <div class="paper-action"><a href="https://arxiv.org/abs/2503.14476" target="_blank" rel="noopener noreferrer" aria-label="Read DAPO paper">Paper ↗</a><span class="paper-pending">Notes pending</span></div>
+          </article>
+        </div>
+        <div class="research-method d-flex flex-column flex-lg-row justify-content-between gap-4">
+          <div><span class="micro">MY REPRODUCIBILITY CHECKLIST</span><h3>A result needs a <em>baseline.</em></h3></div>
+          <p>Implementation details should travel with the result: <strong>hardware, model, dataset, precision, batch size, correctness checks, and the exact comparison</strong>. When those are missing, I treat a performance claim as incomplete.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="background-section section-shell" id="background" aria-labelledby="background-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="section-heading d-flex flex-wrap align-items-end justify-content-between gap-3">
+          <div><div class="section-label"><span>05</span><span>BACKGROUND</span></div><h2 id="background-title">Built in <em>production.</em><br>Driven by <em>research.</em></h2></div>
+          <p class="section-deck">Industry experience informs my focus on efficiency, dependable evaluation, and deployable systems.</p>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <div class="experience-list">
+              <article class="experience-item row g-2">
+                <div class="col-sm-4"><span class="exp-years">2026 · JUL–DEC</span><h3>Trusted Hands Care</h3><span class="exp-location">Software Engineer · Contract</span></div>
+                <div class="col-sm-8"><p>Developed FastAPI/LangGraph workflows with deterministic validation and human review for intake and care-log processes, reporting a 55% reduction in manual administration.</p><p>Added model-tier routing and token/latency telemetry, reducing reported LLM API spending by 42%.</p></div>
+              </article>
+              <article class="experience-item row g-2">
+                <div class="col-sm-4"><span class="exp-years">2025–2026</span><h3>Swizil</h3><span class="exp-location">Software Engineer · Contract</span></div>
+                <div class="col-sm-8"><p>Optimized high-concurrency C++ and Go services to reduce reported media-feed p99 latency by 62%.</p><p>Shipped on-device C++/React Native processing with 45 ms local latency and shortened container deployment turnaround from three hours to 18 minutes.</p></div>
+              </article>
+              <article class="experience-item row g-2">
+                <div class="col-sm-4"><span class="exp-years">2021–2024</span><h3>ZB Financial Holdings</h3><span class="exp-location">Software Engineer · Full-time, then part-time</span></div>
+                <div class="col-sm-8"><p>Built Java/Spring Boot settlement processing and Kafka-based payment pipelines supporting 40M+ monthly transactions; reported reconciliation time fell from six hours to 11 minutes.</p><p>Designed distributed idempotency controls, worked on risk-scoring data pipelines, and mentored engineering interns.</p></div>
+              </article>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="education-box">
+              <h3>Education</h3>
+              <div class="degree"><span>GRADUATE</span><strong>M.S. Computer Science</strong><p>Quinnipiac University</p></div>
+              <div class="degree"><span>UNDERGRADUATE</span><strong>B.Com. Information Systems</strong><p>Midlands State University</p></div>
+              <div class="skill-heading">RESEARCH &amp; ENGINEERING TOOLKIT</div>
+              <div class="skill-line"><span>Research</span><p>GRPO · DPO · DAPO · RLVR · Ablations</p></div>
+              <div class="skill-line"><span>ML compute</span><p>JAX · PyTorch · Triton · XLA · FSDP2</p></div>
+              <div class="skill-line"><span>Systems</span><p>C++20 · Python · CUDA · Go · Linux</p></div>
+              <div class="skill-line"><span>Infrastructure</span><p>Kubernetes · Docker · AWS · Kafka</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+      <div class="container-xxl px-4 px-lg-5">
+        <div class="section-label"><span>06</span><span>CONTACT &amp; COLLABORATION</span></div>
+        <div class="row gy-4 align-items-end">
+          <div class="col-lg-9"><h2 id="contact-title">Let's ask better questions.<br><em>And build the experiments.</em></h2><p>I'm interested in PhD opportunities, research engineering roles, open-source collaboration, and thoughtful conversations about post-training and ML systems.</p></div>
+          <div class="col-lg-3 contact-cta"><a href="mailto:tamuka.manjemu2@gmail.com?subject=Research%20opportunity%20or%20collaboration" class="contact-mail">Start a conversation <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="contact-bottom d-flex flex-wrap justify-content-between gap-3">
+          <a href="mailto:tamuka.manjemu2@gmail.com">tamuka.manjemu2@gmail.com</a>
+          <div class="contact-social"><a href="https://github.com/tamukamanjemu2-pixel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/tamuka-m" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container-xl d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3"><span>© <span id="year">2026</span> Tamuka Manjemu. Built with intent.</span><div class="d-flex flex-wrap gap-4"><a href="mailto:tamuka.manjemu2@gmail.com">Email ↗</a><a href="https://github.com/tamukamanjemu2-pixel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/tamuka-m" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <footer class="site-footer">
+    <div class="container-xxl px-4 px-lg-5 d-flex flex-wrap justify-content-between gap-3">
+      <span>© <span id="year">2026</span> Tamuka Manjemu</span>
+      <span>Designed as a research notebook, not a dashboard.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoA6DQD1KQisBv1FIQ5IhMTQ7f1wCfc/6JA6wYp6Ye9dY" crossorigin="anonymous" onerror="this.removeAttribute('integrity'); this.src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js'"></script>
   <script src="script.js"></script>
 </body>
 </html>

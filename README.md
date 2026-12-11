@@ -1,22 +1,30 @@
-# Tamuka Manjemu — Portfolio
+# Tamuka Manjemu — Research Engineering Portfolio
 
-A polished, responsive, single-page portfolio built with Bootstrap 5, vanilla CSS and a tiny amount of JavaScript. No build tools, npm, paid hosting, or framework required.
+Live site: https://tamukamanjemu2-pixel.github.io/
 
-## Run locally
+A light, editorial single-page academic/research portfolio designed for PhD applications, research engineering roles, and technical collaboration.
 
-Open `index.html` in your browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
+## Purpose
+- Research statement and three concrete interests: post-training, verifiable evaluation, and efficient ML systems
+- Public selected work, including [axon-rl](https://github.com/tamukamanjemu2-pixel/axon-rl) and [Forge](https://github.com/tamukamanjemu2-pixel/forge)
+- Paper-to-code methods index with links to DPO, DeepSeekMath/GRPO and DAPO primary sources
+- Brief production engineering experience, education, and contact details
 
-## Host on GitHub Pages
+## Design / implementation
+- Responsive **Bootstrap 5** + original CSS + tiny vanilla JavaScript
+- No build process, no tracking, no JavaScript framework, no stock/AI-generated hero art
+- Newsreader + DM Sans + IBM Plex Mono typefaces (with system fallbacks)
+- Semantic landmarks, visible keyboard focus, reduced motion support, accessible mobile navigation
+- Hosted from **main** branch, **/** (root) using GitHub Pages
 
-1. On GitHub, create a **public** repository named `tamukamanjemu2-pixel.github.io` (for the root address), with **no** starter README.
-2. Upload the four files from this folder to the repository root: `index.html`, `styles.css`, `script.js`, `README.md`.
-3. Open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then Save.
-4. Visit https://tamukamanjemu2-pixel.github.io/ after GitHub Pages finishes publishing. Check **Actions** if publishing fails.
+## Edit
+- **index.html** — all sections, links, claims, and metadata
+- **styles.css** — colors, typography, layout and responsive styling
+- **script.js** — mobile menu and in-page navigation behavior
 
-Alternatively, put the files in any public repository and enable Pages; its site URL will generally be `https://tamukamanjemu2-pixel.github.io/REPO-NAME/`.
+Push changes to main; GitHub Pages automatically republishes the site.
 
-## Customize
+## Research integrity
+The paper index lists works **by other researchers** that inform implemented methods; it does not claim authorship or peer-reviewed publications. axon-rl measurements are described as local repository-reported benchmarks with their baseline and hardware. Forge distinguishes measured NVIDIA T4 baseline kernels from pending validation. torch-nano-frontier has no public repository linked, and its incomplete benchmark metadata/metrics are omitted rather than invented.
 
-Edit text and URLs in `index.html`; colors and typography live at the top of `styles.css`. All site content and visuals are original HTML/CSS, not generated photos. Bootstrap and web fonts are loaded from CDNs and require internet connectivity.
-
-Before publishing, verify your employment details, education dates, metrics, and the `torch-nano-frontier` repository URL. Avoid adding unresolved `[X%]` placeholders to the public website.
+Review employment claims and dates against approved applications before circulating publicly.
